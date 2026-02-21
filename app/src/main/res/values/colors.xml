@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="astra_primary">#FF6C63FF</color>
+    <color name="astra_secondary">#FF00D4AA</color>
+    <color name="astra_accent">#FFFF6B9D</color>
+    <color name="astra_background">#FF0A0E27</color>
+    <color name="astra_surface">#FF1A1F3D</color>
+    <color name="astra_card">#33FFFFFF</color>
+    <color name="astra_text">#FFFFFFFF</color>
+    <color name="astra_text_secondary">#B3FFFFFF</color>
+    <color name="astra_success">#FF00E676</color>
+    <color name="astra_warning">#FFFFAB40</color>
+    <color name="astra_error">#FFFF5252</color>
+    <color name="astra_glow">#806C63FF</color>
+</resources>

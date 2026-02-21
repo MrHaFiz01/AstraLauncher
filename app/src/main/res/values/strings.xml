@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AstraLauncher</string>
+    <string name="play">LAUNCH</string>
+    <string name="home">Home</string>
+    <string name="versions">Versions</string>
+    <string name="renderer">Renderer</string>
+    <string name="mods">Mods</string>
+    <string name="settings">Settings</string>
+    <string name="logs">Logs</string>
+    <string name="plugins">Plugins</string>
+    <string name="no_version">No version selected</string>
+    <string name="select_version">Select a version</string>
+    <string name="downloading">Downloading…</string>
+    <string name="ready">Ready to play</string>
+    <string name="offline_mode">Offline Mode</string>
+    <string name="microsoft_login">Sign in with Microsoft</string>
+    <string name="memory_allocation">Memory Allocation</string>
+    <string name="java_args">Java Arguments</string>
+    <string name="renderer_selection">Renderer Selection</string>
+</resources>
